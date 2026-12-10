@@ -51,7 +51,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--tom);outline-offset
 .pill::after{content:"→"}.pill:hover{transform:translateY(-2px)}
 .pill.o{background:transparent;color:var(--tom);border:1.5px solid var(--tom)}
 
-.top{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:20px;min-height:72px;border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:20px;min-height:72px;border-bottom:1px solid var(--line);margin-inline:calc(-1*clamp(16px,3vw,40px));padding-inline:clamp(16px,3vw,40px)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.04em;color:var(--tom)}
 .logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--tom);color:#fff;font-style:normal;font-size:15px}
 .logo small{display:block;font-size:9px;letter-spacing:.2em;color:var(--mut);font-weight:600;margin-top:-4px}
